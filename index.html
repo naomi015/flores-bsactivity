@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BS ACTIVITY - Naomi Flores</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .registration-card {
+            max-width: 560px;
+            margin: auto;
+            border-radius: 8px;
+        }
+        .registration-card .card-header {
+            padding: 14px;
+        }
+        .registration-card .form-control,
+        .registration-card .form-select {
+            padding: 10px 12px;
+        }
+        .course-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+        .course-card {
+            height: 100%;
+        }
+        .course-card .card-body {
+            display: flex;
+            flex-direction: column;
+        }
+        .course-card .btn {
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container mt-5">
+    <div class="card shadow registration-card">
+        <div class="card-header bg-primary text-white text-center">
+            <h5 class="mb-0">Student Registration Form</h5>
+        </div>
+
+        <div class="card-body p-4">
+            <form>
+
+                <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Course</label>
+                    <select class="form-select">
+                        <option selected>Choose course</option>
+                        <option>Information Technology</option>
+                        <option>Computer Science</option>
+                        <option>Information Systems</option>
+                    </select>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label d-block">Gender</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender">
+                        <label class="form-check-label">Male</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender">
+                        <label class="form-check-label">Female</label>
+                    </div>
+                </div>
+
+                <button class="btn btn-success w-100 py-2">
+                    Register
+                </button>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5 mb-5">
+    <h2 class="text-center mb-4">Our Courses</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow course-card">
+                <img src="https://media.tenor.com/yoDf2V4bGzQAAAAe/hacker.png" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Information Technology</h5>
+                    <p class="card-text">
+                        Learn programming, networking, and system development using modern tools.
+                    </p>
+                    <a href="#" class="btn btn-primary w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow course-card">
+                <img src="https://umbrellacreative.com.au/wp-content/uploads/2020/01/hide-the-pain-harold-why-you-should-not-use-stock-photos.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Computer Science</h5>
+                    <p class="card-text">
+                        Focus on algorithms, coding, and software engineering fundamentals.
+                    </p>
+                    <a href="#" class="btn btn-success w-100">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow course-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Bpy8p9EIua1tdWBgrulFRzGG3bNTB1gaGA&s" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Information Systems</h5>
+                    <p class="card-text">
+                        Study business systems, databases, and technology solutions.
+                    </p>
+                    <a href="#" class="btn btn-warning w-100">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<hr>
+<p class="text-center text-muted">
+    © 2026 Naomi Nathalie Flores. All rights reserved.
+</p>
+</body>
+</html>
